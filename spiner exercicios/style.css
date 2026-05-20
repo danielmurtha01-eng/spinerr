@@ -1,0 +1,27 @@
+body {
+    background-color: #f0f0f0;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    margin-top: 50px;
+}
+
+h1 {
+    margin-bottom: 30px;
+}
+
+.spinner {
+    width: 250px;
+
+    /* animação */
+    animation: girar 3s ease-out 1;
+}
+
+@keyframes girar {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(3000deg);
+    }
+}
